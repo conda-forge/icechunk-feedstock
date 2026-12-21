@@ -2,9 +2,9 @@ schema_version: 1
 
 context:
   name: icechunk
-  version: "2.5.0"
+  version: "2.6.0"
   python_min: "3.12"
-  sha256: d92bf52914a9a58147dac93483406874b99ad0fab90b20b88f2d491873fce03b
+  sha256: c8c72557cdd2107117a67bd8b073923a5688c2c0e0dc58a5c419360219cd723b
 
 package:
   name: ${{ name|lower }}
