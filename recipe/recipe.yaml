@@ -2,9 +2,9 @@ schema_version: 1
 
 context:
   name: icechunk
-  version: "2.6.0"
+  version: "2.6.1"
   python_min: "3.12"
-  sha256: c8c72557cdd2107117a67bd8b073923a5688c2c0e0dc58a5c419360219cd723b
+  sha256: 5e2095da7f55301b3708cef538e34af3a8002ad47a85fbc9dc93f04e4e5d2b97
 
 package:
   name: ${{ name|lower }}
@@ -15,7 +15,7 @@ source:
   sha256: ${{ sha256 }}
 
 build:
-  number: 1
+  number: 0
   skip: is_abi3 and not is_python_min
   script:
     env:
